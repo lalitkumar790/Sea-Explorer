@@ -1,0 +1,10 @@
+# FreeCAD transient / backup files
+*.FCStd1
+*.FCBak
+*.FCStd.tmp
+*.autosave
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
